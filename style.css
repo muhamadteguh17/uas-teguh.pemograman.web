@@ -1,0 +1,447 @@
+/* =======================
+   GLOBAL STYLE
+======================= */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background: #f4f7fb;
+    color: #1e1e1e;
+    line-height: 1.7;
+}
+
+/* =======================
+   HEADER
+======================= */
+header{
+    width: 100%;
+    background: #1367c6;
+    color: #fff;
+    padding: 18px 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    text-align: center;
+    z-index: 10;
+    box-shadow: 0 2px 8px rgba(0,0,0,.2);
+}
+
+header h1{
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* =======================
+   MAIN LAYOUT
+======================= */
+main{
+    max-width: 900px;
+    margin: 120px auto 60px;
+    background: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,.08);
+}
+
+/* =======================
+   INDEX (Daftar Materi)
+======================= */
+#materi-list{
+    list-style: none;
+    margin-top: 25px;
+}
+
+#materi-list li{
+    background: #e8f1ff;
+    padding: 14px 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    transition: .3s;
+    border: 1px solid rgba(0,0,0,.05);
+}
+
+#materi-list li:hover{
+    background: #1367c6;
+    transform: translateX(5px);
+}
+
+#materi-list li a{
+    color: #0d3f7a;
+    text-decoration: none;
+    font-weight: 600;
+    display: block;
+}
+
+#materi-list li:hover a{
+    color: #fff;
+}
+
+/* =======================
+   HALAMAN MATERI
+======================= */
+main h2{
+    font-size: 26px;
+    margin-bottom: 18px;
+    font-weight: 700;
+}
+
+main p{
+    margin-bottom: 15px;
+    font-size: 17px;
+}
+
+/* =======================
+   BUTTON / LINK KEMBALI
+======================= */
+a{
+    text-decoration: none;
+}
+
+.back-btn{
+    margin-top: 25px;
+    display: inline-block;
+    background: #1367c6;
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 8px;
+    transition: .3s;
+}
+
+.back-btn:hover{
+    background:#0d4b99;
+}
+
+/* =======================
+   RESPONSIVE (HP/TABLET)
+======================= */
+@media(max-width:850px){
+    main{
+        margin: 100px 18px;
+        padding: 25px;
+    }
+}
+
+@media(max-width:550px){
+    header h1{
+        font-size: 20px;
+    }
+    main{
+        padding: 20px;
+    }
+    main h2{
+        font-size: 22px;
+    }
+    main p{
+        font-size: 16px;
+    }
+    #materi-list li{
+        padding: 12px 15px;
+    }
+}
+/* =======================
+   HERO SECTION
+======================= */
+.hero{
+    width: 100%;
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,.45)),
+    url('https://images.unsplash.com/photo-1555949963-aa79dcee981d?auto=format&fit=crop&w=1200&q=60');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin-top: 70px;
+    text-align: center;
+    color: #fff;
+}
+
+.hero-content h2{
+    font-size: 32px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.hero-content p{
+    max-width: 650px;
+    margin: auto;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Tombol Mulai Belajar */
+.btn-primary{
+    background:#1367c6;
+    padding:12px 22px;
+    border-radius:8px;
+    text-decoration:none;
+    color:#fff;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn-primary:hover{
+    background:#0f4d92;
+}
+
+/* Responsive */
+@media(max-width:600px){
+    .hero{
+        height: 55vh;
+        padding: 10px;
+    }
+    .hero-content h2{
+        font-size: 25px;
+    }
+    .hero-content p{
+        font-size:15px;
+    }
+}
+/* === Theme Toggle Button === */
+#theme-toggle {
+    margin-top: 10px;
+    padding: 8px 16px;
+    border-radius: 25px;
+    background: #4A90E2;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+#theme-toggle:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* === Default Light Mode === */
+body {
+    background-color: #f5f7fa;
+    color: #0f172a;
+    transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* === DARK MODE === */
+.dark-mode {
+    background-color: #0f172a !important;
+    color: #e2e8f0 !important;
+}
+
+/* elemen yg berubah warna saat gelap */
+.dark-mode header,
+.dark-mode .container,
+.dark-mode li a {
+    background-color: #1e293b !important;
+    color: #e2e8f0 !important;
+}
+
+/* list link hover dark */
+.dark-mode li a:hover {
+    background-color: #334155 !important;
+}
+
+/* card/materi halaman pertemuan */
+.dark-mode .materi-content {
+    background: #1e293b;
+    color: #e0e6ed;
+}
+
+/* agar shadow tetap terlihat */
+.dark-mode .card {
+    box-shadow: 0 0 10px rgba(255,255,255,0.08);
+}
+/* ——————————— */
+/* FIX DARK MODE HALAMAN MATERI */
+/* ——————————— */
+
+.dark-mode main,
+.dark-mode .content,
+.dark-mode .materi-container {
+    background:#1e293b !important;      /* Warna gelap */
+    color:#e2e8f0 !important;            /* Teks jadi terang */
+}
+
+/* Judul materi */
+.dark-mode h2, 
+.dark-mode h1 {
+    color:#f1f5f9 !important;
+}
+
+/* List / paragraf */
+.dark-mode p,
+.dark-mode li {
+    color:#e2e8f0 !important;
+}
+
+/* Background body */
+body.dark-mode {
+    background:#0f172a !important;
+    color:#e2e8f0 !important;
+}
+
+
+/* Tombol kembali */
+.dark-mode a {
+    color:#93c5fd !important;
+}
+
+/* Tombol style */
+.dark-mode a:hover {
+    color:white !important;
+}
+
+/* Jika kontennya berada dalam box putih, ubah saat gelap */
+.dark-mode main {
+    box-shadow:0 0 0 transparent;
+}
+/* =======================
+   NAVIGATION GLOBAL
+======================= */
+.nav-btns {
+    padding:10px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:6px;
+    background:#f4f4f4;
+    border-top:2px solid #ddd;
+    margin-top:40px;
+}
+
+.nav-btns a {
+    padding:6px 12px;
+    background:white;
+    border:1px solid #ccc;
+    border-radius:6px;
+    text-decoration:none;
+    font-size:14px;
+    transition:.3s;
+}
+
+.nav-btns a:hover,
+.nav-btns a.active {
+    background:#0077ff;
+    color:white;
+}
+
+/* Scroll animation */
+.reveal {
+    opacity:0;
+    transform:translateY(20px);
+    transition:.6s;
+}
+
+.reveal.show {
+    opacity:1;
+    transform:none;
+}
+/* FIX daftar materi hilang & dark mode */
+.dark-mode #materi-list li{
+    background:#1e293b !important;
+    border-color:#334155 !important;
+}
+
+.dark-mode #materi-list li a{
+    color:#e2e8f0 !important;
+}
+
+.dark-mode #materi-list li:hover{
+    background:#334155 !important;
+}
+/* === FIX tampilan daftar materi kembali rapi === */
+#materi-list {
+    list-style: none;
+    padding: 0;
+}
+
+#materi-list li {
+    background: #e8f1ff;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    padding: 14px 18px;
+    border: 1px solid rgba(0,0,0,.08);
+    transition: .3s;
+}
+
+#materi-list li:hover {
+    background:#1367c6;
+    transform: translateX(6px);
+}
+
+#materi-list li a {
+    color:#0d3f7a;
+    font-weight:600;
+    text-decoration:none;
+    display:block;
+}
+
+#materi-list li:hover a {
+    color:white;
+}
+
+/* versi dark mode */
+.dark-mode #materi-list li{
+    background:#1e293b;
+    border-color:#334155;
+}
+
+.dark-mode #materi-list li:hover{
+    background:#334155;
+}
+
+.dark-mode #materi-list li a{
+    color:#e2e8f0;
+}
+.dark-mode #materi-list li:hover a{
+    color:white;
+}
+/* =======================
+   NAV SEBELUMNYA / SELANJUTNYA
+======================= */
+.nav-pertemuan {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(0,0,0,.1);
+}
+
+.nav-pertemuan a {
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+/* tombol sebelumnya */
+.nav-pertemuan .prev {
+    background: #e8f1ff;
+    color: #0d3f7a;
+}
+
+/* tombol selanjutnya */
+.nav-pertemuan .next {
+    background: #1367c6;
+    color: white;
+}
+
+.nav-pertemuan a:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* dark mode */
+.dark-mode .nav-pertemuan {
+    border-color:#334155;
+}
+
+.dark-mode .nav-pertemuan .prev {
+    background:#1e293b;
+    color:#e2e8f0;
+}
